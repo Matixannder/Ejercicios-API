@@ -1,0 +1,9 @@
+#api-consumer {
+    width: 10vh;
+}
+
+#contenedor {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
